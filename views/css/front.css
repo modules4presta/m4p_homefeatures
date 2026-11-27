@@ -1,0 +1,37 @@
+/*
+ * m4p_homefeatures
+ *
+ * @author    Modules4Presta <contact@modules4presta.io>
+ * @copyright 2026 Nice Code sp. z o.o. (Modules4Presta)
+ * @license   https://opensource.org/licenses/MIT MIT License
+ */
+/* Base layout of the section; a theme sets the type and colours. */
+.m4p-hf { padding: 40px 40px 36px; border-radius: 4px; background: #0f5257; color: #fff; }
+.m4p-hf__head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; }
+.m4p-hf__title { margin: 0; color: inherit; }
+.m4p-hf__text { margin: 8px 0 0; }
+.m4p-hf__steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin: 32px 0 0; padding: 0; list-style: none; counter-reset: m4p-hf-step; }
+.m4p-hf__step { position: relative; display: grid; align-content: start; justify-items: start; gap: 6px; padding-top: 56px; counter-increment: m4p-hf-step; }
+.m4p-hf__step::before { content: counter(m4p-hf-step); position: absolute; top: 0; left: 0; display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid rgb(255 255 255 / .6); border-radius: 50%; font-weight: 600; line-height: 1; }
+.m4p-hf__step::after { content: ""; position: absolute; top: 20px; left: 52px; right: -12px; height: 1px; background: rgb(255 255 255 / .3); }
+.m4p-hf__step:last-child::after { display: none; }
+.m4p-hf__step-title { font-size: 17px; }
+.m4p-hf__step-text { font-size: 15px; line-height: 1.5; }
+.m4p-hf__step-meta { margin-top: 2px; font-size: 13px; font-weight: 600; }
+.m4p-hf__step-meta--signal { padding: 3px 8px; border-radius: 2px; background: #e0a526; color: #1c1c1a; }
+
+@media (max-width: 999px) {
+  .m4p-hf__steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .m4p-hf__step:nth-child(2n)::after { display: none; }
+}
+
+@media (max-width: 719px) {
+  .m4p-hf { padding: 24px 20px; border-radius: 0; }
+  .m4p-hf__head { display: grid; gap: 16px; }
+  .m4p-hf__cta { width: 100%; }
+  .m4p-hf__steps { grid-template-columns: minmax(0, 1fr); gap: 0; margin-top: 24px; }
+  .m4p-hf__step { gap: 4px; padding: 6px 0 24px 56px; }
+  .m4p-hf__step:last-child { padding-bottom: 0; }
+  .m4p-hf__step::after, .m4p-hf__step:nth-child(2n)::after { display: block; top: 48px; bottom: 6px; left: 19.5px; right: auto; width: 1px; height: auto; }
+  .m4p-hf__step:last-child::after { display: none; }
+}

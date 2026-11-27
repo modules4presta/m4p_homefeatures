@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="m4p_homefeatures.php" source-language="en-US" target-language="en-US" datatype="plaintext">
+    <body>
+      <trans-unit id="b2314e9df096ad3cb91dc18f92bb6506">
+        <source>A signed-in customer does not see the panel.</source>
+        <target state="final">A signed-in customer does not see the panel.</target>
+      </trans-unit>
+      <trans-unit id="31a3e70aaa79153beba73f1ffef86a99">
+        <source>Button address</source>
+        <target state="final">Button address</target>
+      </trans-unit>
+      <trans-unit id="111082bb18b636c4493e0370dce09f00">
+        <source>Button text</source>
+        <target state="final">Button text</target>
+      </trans-unit>
+      <trans-unit id="b5a7adde1af5c87d7fd797b6245c2a39">
+        <source>Description</source>
+        <target state="final">Description</target>
+      </trans-unit>
+      <trans-unit id="6ac0e7850efb43f89f7c955bc1068f5e">
+        <source>Empty: the registration page.</source>
+        <target state="final">Empty: the registration page.</target>
+      </trans-unit>
+      <trans-unit id="bf3dd5b7286628afaa9054be3a844849">
+        <source>First order steps</source>
+        <target state="final">First order steps</target>
+      </trans-unit>
+      <trans-unit id="787f82b093280bcb87901ea228d7b083">
+        <source>Guests only</source>
+        <target state="final">Guests only</target>
+      </trans-unit>
+      <trans-unit id="8d043c38d6871b29710d924270b6487d">
+        <source>Heading and button</source>
+        <target state="final">Heading and button</target>
+      </trans-unit>
+      <trans-unit id="e683f229c3cca66859ce1b7e2c75f1c6">
+        <source>Highlight the note</source>
+        <target state="final">Highlight the note</target>
+      </trans-unit>
+      <trans-unit id="dffa6ee0ee360642c7e4bd019debd134">
+        <source>Home page panel with the steps from registration to the first delivery and a sign-up button.</source>
+        <target state="final">Home page panel with the steps from registration to the first delivery and a sign-up button.</target>
+      </trans-unit>
+      <trans-unit id="bafd7322c6e97d25b6299b5d6fe8920b">
+        <source>No</source>
+        <target state="final">No</target>
+      </trans-unit>
+      <trans-unit id="3b0649c72650c313a357338dcdfb64ec">
+        <source>Note</source>
+        <target state="final">Note</target>
+      </trans-unit>
+      <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
+        <source>Save</source>
+        <target state="final">Save</target>
+      </trans-unit>
+      <trans-unit id="9a7e58ee13cb727cb7c4acc68f4cafe5">
+        <source>Settings saved.</source>
+        <target state="final">Settings saved.</target>
+      </trans-unit>
+      <trans-unit id="c23ae7e4cba73c435dcca6949f417114">
+        <source>Short: a time, an hour or a deadline, e.g. "by 2 pm".</source>
+        <target state="final">Short: a time, an hour or a deadline, e.g. "by 2 pm".</target>
+      </trans-unit>
+      <trans-unit id="cde3acba2e37b0b011feae0159fb1b6a">
+        <source>Step %number%</source>
+        <target state="final">Step %number%</target>
+      </trans-unit>
+      <trans-unit id="94f68e5548d5142235f1f0f5415b97c8">
+        <source>Text under the title</source>
+        <target state="final">Text under the title</target>
+      </trans-unit>
+      <trans-unit id="816c936f7c7c9f5dd09881e2bb1a1562">
+        <source>The note on a yellow background – for one step, e.g. the order cut-off.</source>
+        <target state="final">The note on a yellow background – for one step, e.g. the order cut-off.</target>
+      </trans-unit>
+      <trans-unit id="b78a3223503896721cca1303f776159b">
+        <source>Title</source>
+        <target state="final">Title</target>
+      </trans-unit>
+      <trans-unit id="93cba07454f06a4a960172bbd6e2a435">
+        <source>Yes</source>
+        <target state="final">Yes</target>
+      </trans-unit>
+      <trans-unit id="fde8e576c1d0a974f9623b975789bc71">
+        <source>Shop view</source>
+        <target state="final">Shop view</target>
+      </trans-unit>
+      <trans-unit id="c53c5362210838f01a9c897ec34a42c0">
+        <source>Both views</source>
+        <target state="final">Both views</target>
+      </trans-unit>
+      <trans-unit id="44fc88bacd34c238d71913ef5dd626c3">
+        <source>Company view (B2B)</source>
+        <target state="final">Company view (B2B)</target>
+      </trans-unit>
+      <trans-unit id="35c86d9b38808af483afb9bc2741fb5b">
+        <source>Consumer view (B2C)</source>
+        <target state="final">Consumer view (B2C)</target>
+      </trans-unit>
+      <trans-unit id="9ed701f357f66668af9d020846c37c62">
+        <source>E.g. the steps of a company order only in the company view. Works together with "Guests only".</source>
+        <target state="final">E.g. the steps of a company order only in the company view. Works together with "Guests only".</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

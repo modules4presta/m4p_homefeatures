@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+	<name>m4p_homefeatures</name>
+	<displayName><![CDATA[First Order Steps]]></displayName>
+	<version><![CDATA[2.0.0]]></version>
+	<description><![CDATA[Home page panel with the steps from registration to the first delivery and a sign-up button.]]></description>
+	<author><![CDATA[Modules4Presta]]></author>
+	<tab><![CDATA[front_office_features]]></tab>
+	<is_configurable>1</is_configurable>
+	<need_instance>0</need_instance>
+</module>
