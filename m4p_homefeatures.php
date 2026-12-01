@@ -1,4 +1,5 @@
 <?php
+
 /**
  * m4p_homefeatures
  *
@@ -215,8 +216,10 @@ class M4p_Homefeatures extends Module
     private function shownInView(): bool
     {
         $view = $this->view();
-        if ($view === self::VIEW_BOTH
-            || !Module::isEnabled(self::CORE_MODULE) || !Module::getInstanceByName(self::CORE_MODULE) || !class_exists('M4pCoreShopMode')) {
+        if (
+            $view === self::VIEW_BOTH
+            || !Module::isEnabled(self::CORE_MODULE) || !Module::getInstanceByName(self::CORE_MODULE) || !class_exists('M4pCoreShopMode')
+        ) {
             return true;
         }
 
