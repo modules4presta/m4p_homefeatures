@@ -29,7 +29,7 @@ class M4p_Homefeatures extends Module
     {
         $this->name = 'm4p_homefeatures';
         $this->tab = 'front_office_features';
-        $this->version = '2.0.0';
+        $this->version = '2.1.0';
         $this->author = 'Modules4Presta';
         $this->need_instance = 0;
         $this->bootstrap = true;
@@ -79,11 +79,41 @@ class M4p_Homefeatures extends Module
         return $keys;
     }
 
+    /** Keys with one value per language: the texts and the button address. */
+    private function langKeys(): array
+    {
+        $keys = [];
+        foreach (self::TEXT_FIELDS as $field) {
+            $keys[] = 'M4P_HF_' . $field;
+        }
+        foreach (range(1, self::STEPS) as $i) {
+            foreach (self::STEP_FIELDS as $field) {
+                $keys[] = "M4P_HF_STEP_{$i}_{$field}";
+            }
+        }
+
+        return $keys;
+    }
+
+    private function text(string $key): string
+    {
+        return trim((string) Configuration::get($key, (int) $this->context->language->id));
+    }
+
     public function getContent(): string
     {
         $output = '';
         if (Tools::isSubmit('submitM4pHomefeatures')) {
+            $langKeys = $this->langKeys();
             foreach ($this->configKeys() as $key) {
+                if (in_array($key, $langKeys, true)) {
+                    $values = [];
+                    foreach (Language::getIDs(false) as $idLang) {
+                        $values[(int) $idLang] = trim((string) Tools::getValue($key . '_' . $idLang));
+                    }
+                    Configuration::updateValue($key, $values);
+                    continue;
+                }
                 if ($key === self::VIEW_KEY) {
                     $view = (string) Tools::getValue($key);
                     Configuration::updateValue($key, in_array($view, self::VIEWS, true) ? $view : self::VIEW_BOTH);
@@ -109,10 +139,10 @@ class M4p_Homefeatures extends Module
             'form' => [
                 'legend' => ['title' => $this->trans('Heading and button', [], 'Modules.M4phomefeatures.Admin'), 'icon' => 'icon-cogs'],
                 'input' => [
-                    ['type' => 'text', 'name' => 'M4P_HF_TITLE', 'label' => $this->trans('Title', [], 'Modules.M4phomefeatures.Admin')],
-                    ['type' => 'text', 'name' => 'M4P_HF_TEXT', 'label' => $this->trans('Text under the title', [], 'Modules.M4phomefeatures.Admin')],
-                    ['type' => 'text', 'name' => 'M4P_HF_CTA_TEXT', 'label' => $this->trans('Button text', [], 'Modules.M4phomefeatures.Admin')],
-                    ['type' => 'text', 'name' => 'M4P_HF_CTA_URL', 'label' => $this->trans('Button address', [], 'Modules.M4phomefeatures.Admin'), 'desc' => $this->trans('Empty: the registration page.', [], 'Modules.M4phomefeatures.Admin')],
+                    ['type' => 'text', 'name' => 'M4P_HF_TITLE', 'lang' => true, 'label' => $this->trans('Title', [], 'Modules.M4phomefeatures.Admin')],
+                    ['type' => 'text', 'name' => 'M4P_HF_TEXT', 'lang' => true, 'label' => $this->trans('Text under the title', [], 'Modules.M4phomefeatures.Admin')],
+                    ['type' => 'text', 'name' => 'M4P_HF_CTA_TEXT', 'lang' => true, 'label' => $this->trans('Button text', [], 'Modules.M4phomefeatures.Admin')],
+                    ['type' => 'text', 'name' => 'M4P_HF_CTA_URL', 'lang' => true, 'label' => $this->trans('Button address', [], 'Modules.M4phomefeatures.Admin'), 'desc' => $this->trans('Empty: the registration page.', [], 'Modules.M4phomefeatures.Admin')],
                     $switch('M4P_HF_GUESTS_ONLY', $this->trans('Guests only', [], 'Modules.M4phomefeatures.Admin'), $this->trans('A signed-in customer does not see the panel.', [], 'Modules.M4phomefeatures.Admin')),
                     [
                         'type' => 'select', 'name' => self::VIEW_KEY, 'label' => $this->trans('Shop view', [], 'Modules.M4phomefeatures.Admin'),
@@ -131,9 +161,9 @@ class M4p_Homefeatures extends Module
             $forms[] = ['form' => [
                 'legend' => ['title' => $this->trans('Step %number%', ['%number%' => $i], 'Modules.M4phomefeatures.Admin'), 'icon' => 'icon-list-ol'],
                 'input' => [
-                    ['type' => 'text', 'name' => "M4P_HF_STEP_{$i}_TITLE", 'label' => $this->trans('Title', [], 'Modules.M4phomefeatures.Admin')],
-                    ['type' => 'textarea', 'name' => "M4P_HF_STEP_{$i}_TEXT", 'label' => $this->trans('Description', [], 'Modules.M4phomefeatures.Admin')],
-                    ['type' => 'text', 'name' => "M4P_HF_STEP_{$i}_META", 'label' => $this->trans('Note', [], 'Modules.M4phomefeatures.Admin'), 'desc' => $this->trans('Short: a time, an hour or a deadline, e.g. "by 2 pm".', [], 'Modules.M4phomefeatures.Admin')],
+                    ['type' => 'text', 'name' => "M4P_HF_STEP_{$i}_TITLE", 'lang' => true, 'label' => $this->trans('Title', [], 'Modules.M4phomefeatures.Admin')],
+                    ['type' => 'textarea', 'name' => "M4P_HF_STEP_{$i}_TEXT", 'lang' => true, 'label' => $this->trans('Description', [], 'Modules.M4phomefeatures.Admin')],
+                    ['type' => 'text', 'name' => "M4P_HF_STEP_{$i}_META", 'lang' => true, 'label' => $this->trans('Note', [], 'Modules.M4phomefeatures.Admin'), 'desc' => $this->trans('Short: a time, an hour or a deadline, e.g. "by 2 pm".', [], 'Modules.M4phomefeatures.Admin')],
                     $switch("M4P_HF_STEP_{$i}_SIGNAL", $this->trans('Highlight the note', [], 'Modules.M4phomefeatures.Admin'), $this->trans('The note on a yellow background – for one step, e.g. the order cut-off.', [], 'Modules.M4phomefeatures.Admin')),
                 ],
                 'submit' => ['title' => $this->trans('Save', [], 'Modules.M4phomefeatures.Admin')],
@@ -142,13 +172,22 @@ class M4p_Homefeatures extends Module
 
         $helper = new HelperForm();
         $helper->module = $this;
-        $helper->default_form_language = (int) $this->context->language->id;
+        $helper->default_form_language = (int) Configuration::get('PS_LANG_DEFAULT');
+        $helper->allow_employee_form_lang = (int) Configuration::get('PS_BO_ALLOW_EMPLOYEE_FORM_LANG');
+        $helper->languages = $this->context->controller->getLanguages();
         $helper->submit_action = 'submitM4pHomefeatures';
         $helper->currentIndex = $this->context->link->getAdminLink('AdminModules', false)
             . '&configure=' . $this->name . '&tab_module=' . $this->tab . '&module_name=' . $this->name;
         $helper->token = Tools::getAdminTokenLite('AdminModules');
+        $langKeys = $this->langKeys();
         foreach ($this->configKeys() as $key) {
-            $helper->tpl_vars['fields_value'][$key] = Configuration::get($key);
+            if (!in_array($key, $langKeys, true)) {
+                $helper->tpl_vars['fields_value'][$key] = Configuration::get($key);
+                continue;
+            }
+            foreach (Language::getIDs(false) as $idLang) {
+                $helper->tpl_vars['fields_value'][$key][(int) $idLang] = Configuration::get($key, (int) $idLang);
+            }
         }
         $helper->tpl_vars['fields_value'][self::VIEW_KEY] = $this->view();
 
@@ -177,27 +216,27 @@ class M4p_Homefeatures extends Module
 
         $steps = [];
         foreach (range(1, self::STEPS) as $i) {
-            $title = (string) Configuration::get("M4P_HF_STEP_{$i}_TITLE");
+            $title = $this->text("M4P_HF_STEP_{$i}_TITLE");
             if ($title === '') {
                 continue;
             }
             $steps[] = [
                 'title' => $title,
-                'text' => (string) Configuration::get("M4P_HF_STEP_{$i}_TEXT"),
-                'meta' => (string) Configuration::get("M4P_HF_STEP_{$i}_META"),
+                'text' => $this->text("M4P_HF_STEP_{$i}_TEXT"),
+                'meta' => $this->text("M4P_HF_STEP_{$i}_META"),
                 'signal' => (bool) Configuration::get("M4P_HF_STEP_{$i}_SIGNAL"),
             ];
         }
-        $title = (string) Configuration::get('M4P_HF_TITLE');
+        $title = $this->text('M4P_HF_TITLE');
         if ($title === '' || $steps === []) {
             return '';
         }
 
         $this->context->smarty->assign('m4p_hf', [
             'title' => $title,
-            'text' => (string) Configuration::get('M4P_HF_TEXT'),
-            'cta_text' => (string) Configuration::get('M4P_HF_CTA_TEXT'),
-            'cta_url' => (string) Configuration::get('M4P_HF_CTA_URL') ?: $this->context->link->getPageLink('registration'),
+            'text' => $this->text('M4P_HF_TEXT'),
+            'cta_text' => $this->text('M4P_HF_CTA_TEXT'),
+            'cta_url' => $this->text('M4P_HF_CTA_URL') ?: $this->context->link->getPageLink('registration'),
             'steps' => $steps,
         ]);
 

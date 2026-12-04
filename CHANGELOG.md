@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [semantic versioning](https://semver.org/).
 
+## [2.1.0] - 2026-12-04
+
+### Added
+- The title, the text under the title, the button text, the button address and every step's title, description
+  and note are set per language; the panel shows the values of the language the visitor browses in.
+- `upgrade/upgrade-2.1.0.php` stores each saved text as the value of every shop language.
+
 ## [2.0.0] - 2026-11-19
 
 ### Added

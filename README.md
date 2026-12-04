@@ -28,6 +28,7 @@ each with a title, a description and a short note such as a time or a deadline.
 
 - **Steps** – a title, a description and a short note each; one note can be highlighted
 - **Button** – leads to the registration page unless another address is set
+- **Languages** – the title, texts, button and steps are entered separately for each shop language
 - **Guests only** – on by default; a signed-in customer does not see the panel
 - **Shop view** – both views, only the company view (B2B) or only the consumer view (B2C) from m4p_core; without m4p_core the panel shows in both views
 - **Phones** – the steps become a vertical timeline
@@ -44,7 +45,7 @@ module deletes all its settings.
 |---|---|
 | PrestaShop | 8.0 – 9.x |
 | PHP | 7.4+ |
-| Requirements | none |
+| Requirements | none; m4p_core is optional and only adds the shop view setting |
 | Multistore | Settings are saved in the shop context of the back office |
 | Themes | Works with any theme – a template and a base layout ship in the module; style the `.m4p-hf__*` classes to match the theme |
 
@@ -61,11 +62,11 @@ The module performs no core overrides and adds no database tables; its settings 
 
 | Setting | Description |
 |---|---|
-| **Title, text under the title** | The heading of the panel. |
-| **Button text, button address** | Empty address: the registration page. |
+| **Title, text under the title** | The heading of the panel, one value per language. |
+| **Button text, button address** | One value per language. Empty address: the registration page. |
 | **Guests only** | On by default. |
 | **Shop view** | Both views by default; B2B or B2C shows the panel only in that view. |
-| **Step 1–4** | Title, description, note and whether the note is highlighted. A step without a title is skipped. |
+| **Step 1–4** | Title, description and note per language, and whether the note is highlighted. A step without a title is skipped. |
 
 ## Frequently asked questions
 
