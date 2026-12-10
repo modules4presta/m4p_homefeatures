@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [semantic versioning](https://semver.org/).
 
+## [2.2.0] - 2026-12-10
+
+### Added
+
+- A fresh install fills in four steps of an order, shown in both views of the shop, in Polish and English; a shop
+  that already has a heading keeps its texts.
+
 ## [2.1.0] - 2026-12-04
 
 ### Added
