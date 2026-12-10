@@ -2,7 +2,7 @@
 <module>
 	<name>m4p_homefeatures</name>
 	<displayName><![CDATA[First Order Steps]]></displayName>
-	<version><![CDATA[2.1.0]]></version>
+	<version><![CDATA[2.2.0]]></version>
 	<description><![CDATA[Home page panel with the steps from registration to the first delivery and a sign-up button.]]></description>
 	<author><![CDATA[Modules4Presta]]></author>
 	<tab><![CDATA[front_office_features]]></tab>

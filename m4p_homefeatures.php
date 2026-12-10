@@ -14,6 +14,8 @@ if (!defined('_PS_VERSION_')) {
     exit;
 }
 
+require_once __DIR__ . '/classes/M4pHomefeaturesSeed.php';
+
 class M4p_Homefeatures extends Module
 {
     private const STEPS = 4;
@@ -29,7 +31,7 @@ class M4p_Homefeatures extends Module
     {
         $this->name = 'm4p_homefeatures';
         $this->tab = 'front_office_features';
-        $this->version = '2.1.0';
+        $this->version = '2.2.0';
         $this->author = 'Modules4Presta';
         $this->need_instance = 0;
         $this->bootstrap = true;
@@ -50,7 +52,8 @@ class M4p_Homefeatures extends Module
     {
         return parent::install()
             && $this->registerHook(['displayHome', 'actionFrontControllerSetMedia'])
-            && Configuration::updateValue('M4P_HF_GUESTS_ONLY', 1);
+            && Configuration::updateValue('M4P_HF_GUESTS_ONLY', 1)
+            && M4pHomefeaturesSeed::run();
     }
 
     public function uninstall(): bool
