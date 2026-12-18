@@ -15,7 +15,7 @@
       <a class="m4p-hf__cta btn btn-lg" href="{$m4p_hf.cta_url|escape:'html':'UTF-8'}">{$m4p_hf.cta_text|escape:'html':'UTF-8'}</a>
     {/if}
   </div>
-  <ol class="m4p-hf__steps">
+  <ol class="m4p-hf__steps m4p-hf__steps--cols-{$m4p_hf.columns|intval}">
     {foreach from=$m4p_hf.steps item=step}
       <li class="m4p-hf__step">
         <b class="m4p-hf__step-title">{$step.title|escape:'html':'UTF-8'}</b>

@@ -23,7 +23,7 @@ class M4pHomefeaturesSeed
     /** Texts per language: Polish for a Polish language, English for every other one. */
     private const TEXTS = [
         'pl' => [
-            'M4P_HF_TITLE' => 'Zamówienie w czterech krokach',
+            'M4P_HF_TITLE' => 'Zamówienie krok po kroku',
             'M4P_HF_TEXT' => 'Konto zakłada się raz, a każdy etap zamówienia widać na koncie.',
             'M4P_HF_STEP_1_TITLE' => 'Wybierz produkty',
             'M4P_HF_STEP_1_TEXT' => 'Ilość ustawisz na liście produktów albo na karcie produktu.',
@@ -39,7 +39,7 @@ class M4pHomefeaturesSeed
             'M4P_HF_STEP_4_META' => 'na koncie',
         ],
         'en' => [
-            'M4P_HF_TITLE' => 'An order in four steps',
+            'M4P_HF_TITLE' => 'An order step by step',
             'M4P_HF_TEXT' => 'You create the account once, and every stage of an order shows in it.',
             'M4P_HF_STEP_1_TITLE' => 'Choose the products',
             'M4P_HF_STEP_1_TEXT' => 'Set the quantity on the product list or on the product page.',
@@ -74,6 +74,8 @@ class M4pHomefeaturesSeed
             }
         }
 
-        return Configuration::updateValue('M4P_HF_VIEW', 'both') && Configuration::updateValue('M4P_HF_STEP_3_SIGNAL', 1);
+        return Configuration::updateValue('M4P_HF_VIEW', 'both')
+            && Configuration::updateValue('M4P_HF_STEPS', 4)
+            && Configuration::updateValue('M4P_HF_STEP_3_SIGNAL', 1);
     }
 }
