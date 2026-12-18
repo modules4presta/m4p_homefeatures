@@ -2,7 +2,7 @@
 
 **A home page panel that walks a new business customer from registration to the first delivery, with a sign-up button at hand.**
 
-> **Meta description (155 chars):** PrestaShop home page panel with up to four numbered steps from registration to the first order and a sign-up button. Free, MIT.
+> **Meta description (155 chars):** PrestaShop home page panel with up to eight numbered steps from registration to the first order and a sign-up button. Free, MIT.
 
 ---
 
@@ -15,13 +15,13 @@ that answer the buyer postpones the decision or asks by phone.
 A short list of steps on the home page answers it before the question is asked and leads straight
 to the registration form.
 
-- **Clear path** – up to four numbered steps from sign-up to delivery
+- **Clear path** – up to eight numbered steps from sign-up to delivery
 - **One button** – the registration page, or any other address
 - **Out of the way for customers** – by default only guests see the panel
 
 ## What the module does
 
-The module adds a panel to `displayHome`: a title, a text, a sign-up button and up to four steps,
+The module adds a panel to `displayHome`: a title, a text, a sign-up button and up to eight steps,
 each with a title, a description and a short note such as a time or a deadline.
 
 ### Key features
@@ -36,7 +36,7 @@ each with a title, a description and a short note such as a time or a deadline.
 
 ### Empty steps, uninstalling
 
-A step without a title is skipped, so the panel works with two or three steps. Uninstalling the
+A step without a title is skipped; with no steps the panel is hidden. Uninstalling the
 module deletes all its settings.
 
 ## Compatibility
@@ -60,13 +60,17 @@ The module performs no core overrides and adds no database tables; its settings 
 
 ## Configuration options
 
+The page opens with the module state: whether the panel shows on the home page, how many steps have a title and who
+sees it. **Content** holds the heading, the button and the steps, **Behaviour** who sees the panel; one
+**Save changes** bar saves both tabs.
+
 | Setting | Description |
 |---|---|
 | **Title, text under the title** | The heading of the panel, one value per language. |
 | **Button text, button address** | One value per language. Empty address: the registration page. |
 | **Guests only** | On by default. |
 | **Shop view** | Both views by default; B2B or B2C shows the panel only in that view. |
-| **Step 1–4** | Title, description and note per language, and whether the note is highlighted. A step without a title is skipped. |
+| **Steps** | Up to eight steps, added, removed and moved up or down. Each has a title, description and note per language, and whether the note is highlighted. A step without a title is skipped. |
 
 ## Frequently asked questions
 

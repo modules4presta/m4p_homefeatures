@@ -20,6 +20,14 @@
 .m4p-hf__step-meta { margin-top: 2px; font-size: 13px; font-weight: 600; }
 .m4p-hf__step-meta--signal { padding: 3px 8px; border-radius: 2px; background: #e0a526; color: #1c1c1a; }
 
+@media (min-width: 1000px) {
+  .m4p-hf__steps--cols-1 { grid-template-columns: minmax(0, 1fr); }
+  .m4p-hf__steps--cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .m4p-hf__steps--cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .m4p-hf__steps--cols-3 > .m4p-hf__step:nth-child(3n)::after,
+  .m4p-hf__steps--cols-4 > .m4p-hf__step:nth-child(4n)::after { display: none; }
+}
+
 @media (max-width: 999px) {
   .m4p-hf__steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .m4p-hf__step:nth-child(2n)::after { display: none; }

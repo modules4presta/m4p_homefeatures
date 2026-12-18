@@ -50,10 +50,6 @@
         <source>Note</source>
         <target state="final">Dopisek</target>
       </trans-unit>
-      <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
-        <source>Save</source>
-        <target state="final">Zapisz</target>
-      </trans-unit>
       <trans-unit id="9a7e58ee13cb727cb7c4acc68f4cafe5">
         <source>Settings saved.</source>
         <target state="final">Zapisano.</target>
@@ -101,6 +97,186 @@
       <trans-unit id="9ed701f357f66668af9d020846c37c62">
         <source>E.g. the steps of a company order only in the company view. Works together with "Guests only".</source>
         <target state="final">Np. kroki zamówienia firmowego tylko w widoku firmowym. Działa razem z polem „Tylko dla niezalogowanych”.</target>
+      </trans-unit>
+      <trans-unit id="1f07afd3bc8c1e38425daf4959fffdf1">
+        <source>Behaviour</source>
+        <target>Działanie</target>
+      </trans-unit>
+      <trans-unit id="2e44a5afa5ff6afd4479bc765f034763">
+        <source>Changed fields: %count%</source>
+        <target>Zmienione pola: %count%</target>
+      </trans-unit>
+      <trans-unit id="c112bb3542e98308d12d5ecb10a67abc">
+        <source>Changes</source>
+        <target>Zmiany</target>
+      </trans-unit>
+      <trans-unit id="f15c1cae7882448b3fb0404682e17e61">
+        <source>Content</source>
+        <target>Treść</target>
+      </trans-unit>
+      <trans-unit id="b9f5c797ebbf55adccdd8539a65a0241">
+        <source>Disabled</source>
+        <target>Wyłączony</target>
+      </trans-unit>
+      <trans-unit id="98313f623bb6f464b9a154eca0b99bf3">
+        <source>Discard changes</source>
+        <target>Odrzuć zmiany</target>
+      </trans-unit>
+      <trans-unit id="5b6cf869265c13af8566f192b4ab3d2a">
+        <source>Documentation</source>
+        <target>Dokumentacja</target>
+      </trans-unit>
+      <trans-unit id="ce2c8aed9c2fa0cfbed56cbda4d8bf07">
+        <source>Empty</source>
+        <target>Pusty</target>
+      </trans-unit>
+      <trans-unit id="aaa64ffb7fd7fac45a954fbe05f82a97">
+        <source>Empty languages: %count%</source>
+        <target>Puste języki: %count%</target>
+      </trans-unit>
+      <trans-unit id="00d23a76e43b46dae9ec7aa9dcbebb32">
+        <source>Enabled</source>
+        <target>Włączony</target>
+      </trans-unit>
+      <trans-unit id="f9ae5e5c44e59f94680af569879f704a">
+        <source>Everyone</source>
+        <target>Wszyscy</target>
+      </trans-unit>
+      <trans-unit id="b5575ccbb46aebc720b22100e45be3f1">
+        <source>Field language</source>
+        <target>Język pola</target>
+      </trans-unit>
+      <trans-unit id="c18403eaa3188813f628bb7c917f03e8">
+        <source>Filled in</source>
+        <target>Wypełniony</target>
+      </trans-unit>
+      <trans-unit id="5999b8900bb8b90cfa1af137d355ff14">
+        <source>Fine</source>
+        <target>W porządku</target>
+      </trans-unit>
+      <trans-unit id="6a26f548831e6a8c26bfbbd9f6ec61e0">
+        <source>Help</source>
+        <target>Pomoc</target>
+      </trans-unit>
+      <trans-unit id="7acdf85c69cc3c5305456a293524386e">
+        <source>Hidden</source>
+        <target>Ukryty</target>
+      </trans-unit>
+      <trans-unit id="a82be0f551b8708bc08eb33cd9ded0cf">
+        <source>Information</source>
+        <target>Informacja</target>
+      </trans-unit>
+      <trans-unit id="47ce62915ed55c7b8da0539e747b84a7">
+        <source>Module state</source>
+        <target>Stan modułu</target>
+      </trans-unit>
+      <trans-unit id="daa6b483e9f6ca081ec7e0b4a352f9e9">
+        <source>Save changes</source>
+        <target>Zapisz zmiany</target>
+      </trans-unit>
+      <trans-unit id="eedf6b8bfc83284c3294ec4b38188e8a">
+        <source>Saving…</source>
+        <target>Zapisywanie…</target>
+      </trans-unit>
+      <trans-unit id="4c41e0bd957698b58100a5c687d757d9">
+        <source>Select all</source>
+        <target>Zaznacz wszystkie</target>
+      </trans-unit>
+      <trans-unit id="42ffc0d055dd635b2658500500851838">
+        <source>Selected %checked% of %total%</source>
+        <target>Zaznaczono %checked% z %total%</target>
+      </trans-unit>
+      <trans-unit id="f4f70727dc34561dfde1a3c529b6205c">
+        <source>Settings</source>
+        <target>Ustawienia</target>
+      </trans-unit>
+      <trans-unit id="a1921ede72e1b8f5c0a39c77ad1865b4">
+        <source>Shown</source>
+        <target>Widoczny</target>
+      </trans-unit>
+      <trans-unit id="092671d6fbcfa9171424fcc805c6ac4a">
+        <source>Up to date</source>
+        <target>Aktualna wersja</target>
+      </trans-unit>
+      <trans-unit id="0d86333ae2b21542e7f43adba70744af">
+        <source>Updates: not checked</source>
+        <target>Aktualizacje: nie sprawdzono</target>
+      </trans-unit>
+      <trans-unit id="e9e8a4aababff87614c177f477a3fe79">
+        <source>Who sees it</source>
+        <target>Kto widzi</target>
+      </trans-unit>
+      <trans-unit id="fdba4746e8ed1ba8694393b0be6848c3">
+        <source>of %total%</source>
+        <target>z %total%</target>
+      </trans-unit>
+      <trans-unit id="efc8e3fba0f9d349148204957f72f23f">
+        <source>Fill in the title and at least one step</source>
+        <target>Wpisz tytuł i co najmniej jeden krok</target>
+      </trans-unit>
+      <trans-unit id="4229e0630f34b4f8085774240b1e39ff">
+        <source>Guests</source>
+        <target>Goście</target>
+      </trans-unit>
+      <trans-unit id="66523726c100075cf7963cedab43b21e">
+        <source>Panel on the home page</source>
+        <target>Panel na stronie głównej</target>
+      </trans-unit>
+      <trans-unit id="f3a29486bed19a90f2da6d007818b427">
+        <source>Steps</source>
+        <target>Kroki</target>
+      </trans-unit>
+      <trans-unit id="5dcf049ac78b50899757adda9d5d5f10">
+        <source>The panel is not shown</source>
+        <target>Panel nie jest widoczny</target>
+      </trans-unit>
+      <trans-unit id="9dc1d183d9c4d9294f35b064239c6787">
+        <source>The steps from registration to the first delivery and a sign-up button on the home page.</source>
+        <target>Kroki od rejestracji do pierwszej dostawy i przycisk rejestracji na stronie głównej.</target>
+      </trans-unit>
+      <trans-unit id="4b41092a105fcd6dc4c1a3284ddb99e3">
+        <source>Who sees the panel</source>
+        <target>Kto widzi panel</target>
+      </trans-unit>
+      <trans-unit id="5185d252c6c0fc531d7ddf581f1f3767">
+        <source>Add step</source>
+        <target>Dodaj krok</target>
+      </trans-unit>
+      <trans-unit id="dd9f0c7e1bb3b749bd423e3544b4a8e3">
+        <source>Move down</source>
+        <target>Przesuń niżej</target>
+      </trans-unit>
+      <trans-unit id="f77af7695f71323808f9b6e2795cde86">
+        <source>Move up</source>
+        <target>Przesuń wyżej</target>
+      </trans-unit>
+      <trans-unit id="d1f8f0f45764e3254ad1794654f756fb">
+        <source>No steps. The panel is not shown on the home page.</source>
+        <target>Brak kroków. Panel nie jest wyświetlany na stronie głównej.</target>
+      </trans-unit>
+      <trans-unit id="d996a33b1f8bbb19e751d38f03c01af7">
+        <source>Remove step</source>
+        <target>Usuń krok</target>
+      </trans-unit>
+      <trans-unit id="505b0a5ae10e91250510a90add98e21a">
+        <source>Steps: %count% of %total%</source>
+        <target>Kroki: %count% z %total%</target>
+      </trans-unit>
+      <trans-unit id="12bc61c15e9d2e49d5f80007ebf5cba8">
+        <source>Up to %max% steps, shown in this order. A step without a title is not shown.</source>
+        <target>Do %max% kroków, wyświetlanych w tej kolejności. Krok bez tytułu nie jest wyświetlany.</target>
+      </trans-unit>
+      <trans-unit id="880b8d1d8efb6b0f47f9d41caa69e378">
+        <source>No title – the step is not shown</source>
+        <target>Bez tytułu – krok nie jest wyświetlany</target>
+      </trans-unit>
+      <trans-unit id="820dbd2b8f606aff866c0bbfb6b737c1">
+        <source>Changed</source>
+        <target>Zmieniony</target>
+      </trans-unit>
+      <trans-unit id="83cb5b4f508d836f2b84b9e856a4f487">
+        <source>Version %version% available</source>
+        <target state="final">Dostępna wersja %version%</target>
       </trans-unit>
     </body>
   </file>

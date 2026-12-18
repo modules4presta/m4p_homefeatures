@@ -4,6 +4,19 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [semantic versioning](https://semver.org/).
 
+## [2.3.0] - 2026-12-15
+
+### Added
+
+- Up to eight steps: steps are added, removed and moved up or down on the settings page; with no steps the panel is
+  hidden. Five to eight steps show in two rows on a computer.
+- The steps on the settings page are a folding list: each row shows the title and the note, and opens for editing.
+
+### Changed
+
+- New settings page: module header with state tiles, Content and Behaviour tabs, and a save bar that counts changed
+  fields.
+
 ## [2.2.0] - 2026-12-10
 
 ### Added
